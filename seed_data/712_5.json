@@ -1,0 +1,95 @@
+{
+  "schema_version": "MH_7_12_v1.0",
+
+  "document_metadata": {
+    "document_type": "7/12 Extract",
+    "state": "Maharashtra",
+    "issuing_authority": "Mahabhulekh",
+    "village_form": "गाव नमुना सात (डिजिटल स्वाक्षरीत)",
+    "download_datetime": "01-11-2025",
+    "digital_verification_number": null,
+    "last_mutation_number": null,
+    "last_mutation_date": null,
+    "digitally_signed_datetime": null
+  },
+
+  "location_details": {
+    "village": "मार्गासनी",
+    "village_code": "556615",
+    "taluka": "खेड",
+    "district": "पुणे",
+    "survey_number": "254",
+    "subdivision": null,
+    "pu_id": "32689106975"
+  },
+
+  "account_details": [
+    {
+      "khata_number": "404",
+      "holders": [
+        "राजेंद्र विठ्ठल जाधव",
+        "सुनिता राजेंद्र जाधव",
+        "अशोक विठ्ठल जाधव",
+        "अनिता अशोक जाधव"
+      ],
+      "area": "1.13.00",
+      "assessment": "0.30",
+      "pot_kharaba": "0.00.00",
+      "mutation_ref": null
+    },
+    {
+      "khata_number": "777",
+      "holders": [
+        "मधुकर विठ्ठल जाधव"
+      ],
+      "area": "0.53.00",
+      "assessment": "0.31",
+      "pot_kharaba": "0.00.00",
+      "mutation_ref": null
+    }
+  ],
+
+  "area_summary": {
+    "unit": "हे.आर.चौ.मी",
+    "cultivable_land": {
+      "jirayat": "1.66.00",
+      "bagayat": null,
+      "total_cultivable": "1.66.00"
+    },
+    "pot_kharaba": {
+      "class_a": null,
+      "class_b": null,
+      "total_pot_kharaba": "0.00.00"
+    },
+    "grand_total_area": "1.66.00",
+    "total_assessment": "0.61"
+  },
+
+  "other_rights_and_remarks": {
+    "bank_entry": null,
+    "agreement_entries": [],
+    "pending_mutation": null
+  },
+
+  "old_mutation_entries": [],
+
+  "crop_details_form_12": {
+    "years": [
+      {
+        "year": "2017-18",
+        "season": "खरीप",
+        "crop_name": "भात",
+        "irrigated_area": "1.1000",
+        "non_irrigated_area": null
+      },
+      {
+        "year": "2018-19",
+        "season": "खरीप",
+        "crop_name": "भात",
+        "irrigated_area": "0.5107",
+        "non_irrigated_area": null
+      }
+    ],
+    "note": "सदर नोंद मोबाइल ॲपद्वारे घेण्यात आलेली आहे"
+  }
+}

@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            font-size: 12px;
+        }
+        h1 {
+            text-align: center;
+        }
+        .section {
+            margin-top: 20px;
+        }
+        .divider {
+            border-top: 1px solid black;
+            margin: 10px 0;
+        }
+    </style>
+</head>
+<body>
+
+<h1>PROPINTEL</h1>
+<h2 style="text-align:center;">Property Legal Risk Assessment Report</h2>
+<div class="divider"></div>
+
+<p><strong>Report ID:</strong> {{ report.id }}</p>
+<p><strong>Generated On:</strong> {{ report.created_at }}</p>
+<p><strong>Property ID:</strong> {{ property.id }}</p>
+
+<div class="section">
+    <h3>Property Details</h3>
+    <p><strong>Village:</strong> {{ property.village }}</p>
+    <p><strong>Survey No:</strong> {{ property.survey_no }}</p>
+</div>
+
+<div class="section">
+    <h3>Risk Summary</h3>
+    <p><strong>Risk Score:</strong> {{ report.risk_score }} / 100</p>
+    <p><strong>Risk Level:</strong> {{ report.risk_level }}</p>
+</div>
+
+<div class="section">
+    <h3>Identified Risk Factors</h3>
+    <ul>
+        {% for factor in report.risk_factors %}
+            <li>{{ factor }}</li>
+        {% endfor %}
+    </ul>
+</div>
+
+<div class="section">
+    <h3>Documents Required to Mitigate Risks</h3>
+    {% for key, docs in report.recommended_documents.items %}
+        <p><strong>{{ key }}</strong></p>
+        <ul>
+            {% for doc in docs %}
+                <li>{{ doc }}</li>
+            {% endfor %}
+        </ul>
+    {% endfor %}
+</div>
+
+<div class="section">
+    <h3>Disclaimer</h3>
+    <p>
+        This report is generated based on structured 7/12 records.
+        It is an automated legal risk assessment tool and should not
+        replace professional legal consultation.
+    </p>
+</div>
+
+<div class="divider"></div>
+<p style="text-align:center;">
+© 2026 PropIntel – Legal Intelligence for Land Buyers
+</p>
+
+</body>
+</html>

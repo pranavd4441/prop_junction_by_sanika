@@ -1,0 +1,138 @@
+{
+  "schema_version": "MH_7_12_v1.0",
+
+  "document_metadata": {
+    "document_type": "7/12 Extract",
+    "state": "Maharashtra",
+    "issuing_authority": "Mahabhulekh",
+    "village_form": "गाव नमुना 7",
+    "download_datetime": "13-01-2025 09:12:58 AM",
+    "digital_verification_number": "2504100001567111",
+    "last_mutation_number": "11304",
+    "last_mutation_date": "18-10-2024",
+    "digitally_signed_datetime": "18-10-2024 05:24:09 PM"
+  },
+
+  "location_details": {
+    "village": "मरकळ",
+    "village_code": "555855",
+    "taluka": "खेड",
+    "district": "पुणे",
+    "survey_number": "471",
+    "subdivision": null,
+    "pu_id": "1897773336718977733367"
+  },
+
+  "account_details": [
+    {
+      "khata_number": "12033",
+      "holders": [
+        "गिताराम बाबुराव धाऊ",
+        "छगन बाबुराव धाऊ",
+        "दत्ता बाबुराव धाऊ",
+        "ज्ञानेश्वर बाबुराव धाऊ",
+        "तुकाराम बाबुराव धाऊ",
+        "संतोष शंकर धाऊ",
+        "मंदा गुलाबराव काटे",
+        "आशा वसंतराव आखाडे",
+        "शकुंतला शंकर धाऊ"
+      ],
+      "area": "0.00.00",
+      "pot_kharaba": "0",
+      "mutation_ref": "11240"
+    },
+    {
+      "khata_number": "12034",
+      "holders": [
+        "हौसाबाई जयसिंग तुपे",
+        "कौशल्या किसन दौडकर"
+      ],
+      "area": "0.00.00",
+      "pot_kharaba": "0",
+      "mutation_ref": "11025"
+    },
+    {
+      "khata_number": "12106",
+      "holder": "गिताराम बाबुराव धाऊ",
+      "area": "1.04.00",
+      "assessment": "3.75",
+      "pot_kharaba": "0.02.00",
+      "mutation_ref": "11240"
+    },
+    {
+      "khata_number": "12109",
+      "holder": "ज्ञानेश्वर बाबुराव धाऊ",
+      "area": "1.04.00",
+      "assessment": "3.75",
+      "pot_kharaba": "0.02.00",
+      "mutation_ref": "11240"
+    }
+  ],
+
+  "area_summary": {
+    "unit": "हे.आर.चौ.मी",
+    "cultivable_land": {
+      "jirayat": "2.08.00",
+      "bagayat": null,
+      "total_cultivable": "2.08.00"
+    },
+    "pot_kharaba": {
+      "class_a": "0.04.00",
+      "class_b": null,
+      "total_pot_kharaba": "0.04.00"
+    },
+    "grand_total_area": "2.12.00",
+    "total_assessment": "7.50"
+  },
+
+  "other_rights_and_remarks": {
+    "common_well_area": "0.0500 आर",
+    "well_usage_reference_document": "10787 dated 08/08/2024",
+    "bank_entry": "पुणे जिल्हा मध्यवर्ती सह बँक मरकळ - रु. 525000/-",
+    "agreement_entries": [
+      "इकरार - वि.का.स.सो.",
+      "रक्कम 50000/- दिनांक 18/11/1997",
+      "इकरार - गिताराम बाबुराम धाऊ पुरता"
+    ],
+    "pending_mutation": "नाही"
+  },
+
+  "old_mutation_entries": [
+    "3083",
+    "3143",
+    "5476",
+    "7064",
+    "8372",
+    "8598"
+  ],
+
+  "crop_details_form_12": {
+    "years": [
+      {
+        "year": "2018-19",
+        "season": "खरीप",
+        "crop_name": "कांदा",
+        "irrigated_area": "2.0300",
+        "non_irrigated_area": "0.0",
+        "irrigation_source": "विहीरपड",
+        "well_area": "0.0500"
+      },
+      {
+        "year": "2019-20",
+        "season": "खरीप",
+        "crop_name": "कांदा",
+        "irrigated_area": "2.0300",
+        "non_irrigated_area": "0.0",
+        "irrigation_source": "विहीरपड",
+        "well_area": "0.0500"
+      },
+      {
+        "year": "2020-21",
+        "season": "खरीप",
+        "crop_name": "कांदा",
+        "irrigated_area": "2.0300"
+      }
+    ],
+    "note": "नोंद मोबाइल ॲपद्वारे घेण्यात आलेली आहे"
+  }
+}

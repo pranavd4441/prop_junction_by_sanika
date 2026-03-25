@@ -1,0 +1,128 @@
+{
+  "schema_version": "MH_7_12_v1.0",
+
+  "document_metadata": {
+    "document_type": "7/12 Extract",
+    "state": "Maharashtra",
+    "issuing_authority": "Mahabhulekh",
+    "village_form": "गाव नमुना सात (डिजिटल स्वाक्षरीत)",
+    "download_datetime": "06-03-2024 04:13:59 PM",
+    "digital_verification_number": "2504100001455029",
+    "last_mutation_number": "10617",
+    "last_mutation_date": "15-05-2023",
+    "digitally_signed_datetime": "15-05-2023 05:15:33 PM"
+  },
+
+  "location_details": {
+    "village": "मरकळ",
+    "village_code": "555855",
+    "taluka": "खेड",
+    "district": "पुणे",
+    "survey_number": "454",
+    "subdivision": null,
+    "pu_id": "32372650570"
+  },
+
+  "account_details": [
+    {
+      "khata_number": "201",
+      "holders": [
+        "गिताराम बाबुराव धाऊ",
+        "छगन बाबुराव धाऊ",
+        "दत्तात्रय बाबुराव धाऊ",
+        "ज्ञानेश्वर बाबुराव धाऊ",
+        "तुकाराम बाबुराव धाऊ",
+        "संतोष शंकर धाऊ",
+        "मंदा गुलाबराव काटे",
+        "आशा वसंतराव आखाडे",
+        "शकुंतला शंकर धाऊ"
+      ],
+      "area": "1.69.00",
+      "assessment": "6.50",
+      "pot_kharaba": "0.01.00",
+      "mutation_ref": "10617"
+    },
+    {
+      "khata_number": "1623",
+      "holder": "छगन बाबुराव धाऊ",
+      "area": "0.40.00",
+      "assessment": "1.54",
+      "pot_kharaba": null,
+      "mutation_ref": "10617"
+    }
+  ],
+
+  "area_summary": {
+    "unit": "हे.आर.चौ.मी",
+    "cultivable_land": {
+      "jirayat": "1.69.00",
+      "bagayat": null,
+      "total_cultivable": "1.69.00"
+    },
+    "pot_kharaba": {
+      "class_a": "0.01.00",
+      "class_b": null,
+      "total_pot_kharaba": "0.01.00"
+    },
+    "grand_total_area": "1.70.00",
+    "total_assessment": "6.50"
+  },
+
+  "other_rights_and_remarks": {
+    "bank_entry": "पुणे जिल्हा मध्यवर्ती सह बँक मरकळ - रु. 525000/-",
+    "agreement_entries": [
+      "रक्कम 50000/- दिनांक 18/11/1997",
+      "इकरार नोंद (5476)",
+      "बँक कर्ज नोंद (7064)"
+    ],
+    "pending_mutation": "नाही"
+  },
+
+  "old_mutation_entries": [
+    "3143",
+    "6558",
+    "8371",
+    "8598"
+  ],
+
+  "crop_details_form_12": {
+    "years": [
+      {
+        "year": "2016-17",
+        "season": "खरीप",
+        "crop_name": "ज्वारी",
+        "irrigated_area": "0.8000",
+        "non_irrigated_area": "0.0",
+        "irrigation_source": "पड"
+      },
+      {
+        "year": "2017-18",
+        "season": "खरीप",
+        "crop_name": "ज्वारी",
+        "irrigated_area": "0.8000",
+        "non_irrigated_area": "0.0"
+      },
+      {
+        "year": "2018-19",
+        "season": "खरीप",
+        "crop_name": "ज्वारी",
+        "irrigated_area": "0.8000",
+        "non_irrigated_area": "0.0"
+      },
+      {
+        "year": "2019-20",
+        "season": "खरीप",
+        "crop_name": "ज्वारी",
+        "irrigated_area": "0.8000",
+        "non_irrigated_area": "0.0"
+      },
+      {
+        "year": "2020-21",
+        "season": "खरीप",
+        "crop_name": "ज्वारी",
+        "irrigated_area": "0.8000"
+      }
+    ],
+    "note": "सर्व नोंदी मोबाइल ॲप द्वारे घेण्यात आलेल्या आहेत"
+  }
+}
